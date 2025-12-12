@@ -118,6 +118,7 @@ Prescription builds recommended medicines
 GUI displays everything neatly
 
 📸 Screenshots
+<img width="1153" height="739" alt="image" src="https://github.com/user-attachments/assets/5084eeed-3050-4dc9-a07f-ca6dc6e77173" />
 
 
 
